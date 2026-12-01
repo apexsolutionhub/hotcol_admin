@@ -176,7 +176,7 @@ export function ApexShell({ children }: { children: React.ReactNode }) {
               <ApexLogo size={40} className="shrink-0 opacity-95" />
               <div className="min-w-0 group-data-[collapsible=icon]:hidden">
                 <p className="truncate text-sm font-semibold tracking-tight text-sidebar-foreground">
-                  Apex · HotCol
+                  Apex · HostPilot
                 </p>
                 <p className="truncate text-[11px] text-muted-foreground">
                   Operations & monitoring

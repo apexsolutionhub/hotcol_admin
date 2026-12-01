@@ -77,7 +77,7 @@ export default function DashboardHomePage() {
         description={
           pendingTotal > 0
             ? `${pendingTotal} item${pendingTotal === 1 ? "" : "s"} across your queues need attention today.`
-            : `${summary.totalTenants} properties on HotCol — all queues are clear.`
+            : `${summary.totalTenants} properties on HostPilot — all queues are clear.`
         }
         actions={
           <div className="flex flex-wrap gap-2">

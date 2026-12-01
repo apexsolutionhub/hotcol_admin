@@ -49,7 +49,7 @@ export function ApexTenantLogoEditor({
   return (
     <ApexTenantTabShell
       title="Property logo"
-      description="Replace the logo shown across HotCol for this property. Name, TIN, and business type stay unchanged."
+      description="Replace the logo shown across HostPilot for this property. Name, TIN, and business type stay unchanged."
       icon={ImageIcon}
       tone="gold"
       actions={

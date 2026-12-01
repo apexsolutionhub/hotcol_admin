@@ -159,7 +159,7 @@ export function ApexTotalTenantsBanner({ total }: { total: number }) {
           <p className="text-5xl font-bold tabular-nums tracking-tight text-foreground sm:text-6xl">
             {total}
           </p>
-          <p className="text-sm text-muted-foreground">Properties on HotCol</p>
+          <p className="text-sm text-muted-foreground">Properties on HostPilot</p>
         </div>
         <p className="max-w-md text-sm leading-relaxed text-pretty text-muted-foreground">
           Every café, restaurant, and hotel in one operations console — payments, onboarding,

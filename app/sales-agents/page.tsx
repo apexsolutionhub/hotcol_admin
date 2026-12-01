@@ -35,7 +35,7 @@ export default function SalesAgentsPage() {
     <div className="space-y-8">
       <ApexPageHeader
         title="Sales Agents"
-        description="Register the people who sell HotCol. They appear as an optional choice on signup and create tenant."
+        description="Register the people who sell HostPilot. They appear as an optional choice on signup and create tenant."
         breadcrumbs={[{ label: "Sales Agents" }]}
       />
       <ApexSalesAgentsTable agents={agents} onChanged={() => void reload()} />

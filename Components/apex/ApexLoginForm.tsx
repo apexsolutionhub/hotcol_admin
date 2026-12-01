@@ -50,7 +50,7 @@ export function ApexLoginForm() {
   return (
     <div className="w-full max-w-md space-y-6">
       <div className="space-y-1 lg:hidden">
-        <p className="text-sm font-medium text-muted-foreground">Apex · HotCol</p>
+        <p className="text-sm font-medium text-muted-foreground">Apex · HostPilot</p>
         <h2 className="apex-gradient-text text-2xl font-bold tracking-tight">Sign in</h2>
       </div>
 

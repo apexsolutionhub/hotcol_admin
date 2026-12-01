@@ -128,7 +128,7 @@ export default function FeedbackThreadPage() {
               <ApexEmptyState
                 icon={MessageCircle}
                 title="Start the conversation"
-                description="Send the first message — the property team will see it in their HotCol app."
+                description="Send the first message — the property team will see it in their HostPilot app."
               />
             ) : (
               messagesWithDividers.map(({ msg, showDivider, dateLabel }) => {

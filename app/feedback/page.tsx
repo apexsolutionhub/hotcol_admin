@@ -127,7 +127,7 @@ function FeedbackList() {
             <ApexEmptyState
               icon={MessageCircle}
               title="No active properties"
-              description="Active HotCol properties will appear here for chat."
+              description="Active HostPilot properties will appear here for chat."
               action={<ApexStartChatDialog onDone={() => load(true)} />}
             />
           </div>

@@ -233,7 +233,7 @@ export function ApexCreateTenantForm({ onCreated, onNavigateWithoutOwner }: Prop
                   loading={salesAgentsLoading}
                 />
                 <p className="text-xs text-muted-foreground">
-                  Leave unselected if the customer found HotCol on their own.
+                  Leave unselected if the customer found HostPilot on their own.
                 </p>
                 <FormMessage />
               </FormItem>

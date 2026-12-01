@@ -17,7 +17,7 @@ export default function LoginPage() {
           <ApexLogo size={56} priority className="drop-shadow-[0_0_24px_oklch(0.62_0.12_195/0.45)]" />
           <div>
             <p className="text-lg font-bold tracking-tight">Apex Solution</p>
-            <p className="text-sm text-white/80">HotCol operations</p>
+            <p className="text-sm text-white/80">HostPilot operations</p>
           </div>
         </div>
         <div className="relative z-10 mt-16 max-w-md space-y-5 lg:mt-0">

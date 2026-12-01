@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Apex Dashboard — HotCol",
-  description: "Apex Solution tenant management for HotCol",
+  title: "Apex Dashboard — HostPilot",
+  description: "Apex Solution tenant management for HostPilot",
 };
 
 export default function RootLayout({

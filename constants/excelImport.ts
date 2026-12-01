@@ -242,7 +242,7 @@ export const EXCEL_IMPORT_DEFINITIONS: ExcelImportDefinition[] = [
     kind: "purchase_request",
     title: "Purchase request",
     description:
-      "Seed purchase lines the property already tracked outside Hotcol.",
+      "Seed purchase lines the property already tracked outside HostPilot.",
     requiredModule: "Inventory",
     lodgingOnly: true,
     sheetName: "Purchase_request",
@@ -335,7 +335,7 @@ export const EXCEL_IMPORT_DEFINITIONS: ExcelImportDefinition[] = [
         key: "itemRegistrationId",
         label: "Item registration ID",
         required: false,
-        hint: "Optional when the item already exists in Hotcol",
+        hint: "Optional when the item already exists in HostPilot",
       },
       {
         key: "itemName",

@@ -130,7 +130,7 @@ export function ApexTenantModulesEditor({
             <div>
               <p className="text-sm font-medium">Waiter ordering</p>
               <p className="text-xs text-muted-foreground">
-                Permit HotCol Waiter portal login and ordering for this property
+                Permit HostPilot Waiter portal login and ordering for this property
               </p>
             </div>
             <Switch
