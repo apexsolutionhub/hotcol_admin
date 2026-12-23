@@ -62,7 +62,7 @@ export function ApexLoginForm() {
             <span className="apex-gradient-text">Sign in</span>
           </CardTitle>
           <CardDescription>
-            Single Apex operations credential (seeded via GraphQl-BackEnd)
+            Single Apex operations credential (seeded via hotcol-user/BackEnd)
           </CardDescription>
         </CardHeader>
         <CardContent>

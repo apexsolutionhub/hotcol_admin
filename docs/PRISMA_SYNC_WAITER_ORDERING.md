@@ -1,6 +1,6 @@
 # Prisma sync — waiter ordering
 
-Shared DB fields for HostPilot Waiter. Apply DDL from **hotcol-user/BackEnd** (`prisma db push` or migrate). Apex GraphQl-BackEnd only needs `prisma generate` (do not `db push` from Apex).
+Shared DB fields for HostPilot Waiter. Apply DDL from **hotcol-user/BackEnd** (`prisma db push` or migrate). The shared GraphQL API lives in that same folder.
 
 ## `tenant_account`
 
@@ -28,4 +28,4 @@ Shared DB fields for HostPilot Waiter. Apply DDL from **hotcol-user/BackEnd** (`
 
 ## New model `waiter_payment_approval_request`
 
-See `schema.prisma` in hotcol-user / GraphQl-BackEnd (keep mirrored).
+See `schema.prisma` in hotcol-user/BackEnd.

@@ -1,6 +1,6 @@
 # Prisma schema sync — hotcol-user project
 
-The Apex dashboard backend (`GraphQl-BackEnd/prisma/schema.prisma`) added models and fields for **editable module pricing** and **tenant fee overrides**.
+The shared HostPilot backend (`hotcol-user/BackEnd/prisma/schema.prisma`) includes models and fields for **editable module pricing** and **tenant fee overrides**.
 
 Copy the same definitions into your **hotcol-user** `schema.prisma`, then run migrations on that database (shared MySQL).
 
@@ -44,7 +44,7 @@ Add index:
 
 ## After editing schema
 
-From **GraphQl-BackEnd** (or hotcol-user if that owns migrations):
+From **hotcol-user/BackEnd**:
 
 ```bash
 npx prisma migrate dev --name subscription_pricing_rule

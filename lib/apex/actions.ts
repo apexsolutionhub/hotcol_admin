@@ -430,7 +430,7 @@ export function mapApexLoginError(error: unknown): string {
     return "Invalid username or password.";
   }
   if (m.includes("pool timeout") || m.includes("failed to retrieve a connection")) {
-    return "Apex API could not open a database connection. Set DATABASE_URL on hotcol-admin-backend and redeploy.";
+    return "Apex API could not open a database connection. Set DATABASE_URL on hotcol-backend and redeploy.";
   }
   return raw || "Login failed";
 }

@@ -327,7 +327,7 @@ export function ApexTenantExcelImport({ tenant }: Props) {
       if (isImportApiMissingError(msg)) {
         setImportApiMissing(true);
         toast.error(
-          "Import API is not deployed on hotcol-admin-backend yet. Your file is validated and ready — redeploy the backend with apexImportTenantExcel to write rows.",
+          "Import API is not deployed on hotcol-backend yet. Your file is validated and ready — redeploy the backend with apexImportTenantExcel to write rows.",
         );
       } else if (msg) {
         toast.error(msg);
@@ -711,9 +711,9 @@ export function ApexTenantExcelImport({ tenant }: Props) {
                     </span>{" "}
                     mutation on{" "}
                     <span className="font-medium text-foreground">
-                      hotcol-admin-backend
+                      hotcol-backend
                     </span>
-                    . Redeploy GraphQl-BackEnd, then click Import again.
+                    . Redeploy hotcol-backend, then click Import again.
                   </p>
                 </div>
               ) : null}
