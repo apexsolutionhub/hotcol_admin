@@ -50,6 +50,7 @@ export default function RootLayout({
           />
         </ThemeProvider>
       </body>
+      <script defer src="https://atrio-analytics.apxcore.io/script.js" data-website-id="3df75378-c324-4c37-b10e-fe3ea6172607"></script>
     </html>
   );
 }
