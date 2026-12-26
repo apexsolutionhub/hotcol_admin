@@ -45,7 +45,7 @@ export function SignupApexAccessSection({
             Payment received
           </Label>
           <p className="text-xs text-muted-foreground">
-            Approve setup immediately — {roleLabel} can log in to hotcol-user
+            Approve setup immediately — {roleLabel} can log in to Atrio
           </p>
         </div>
         <Switch

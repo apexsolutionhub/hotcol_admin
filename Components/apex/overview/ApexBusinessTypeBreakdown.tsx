@@ -27,7 +27,7 @@ export function ApexBusinessTypeBreakdown({ summary }: { summary: DashboardSumma
           Properties by type
         </CardTitle>
         <CardDescription className="text-[13px]">
-          Café &amp; restaurant, hotel, resort, and pension on HostPilot
+          Café &amp; restaurant, hotel, resort, and pension on Atrio
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-4 pt-5">
@@ -35,7 +35,7 @@ export function ApexBusinessTypeBreakdown({ summary }: { summary: DashboardSumma
           <ApexEmptyState
             icon={Building2}
             title="No tenant data yet"
-            description="Properties will appear here once they register on HostPilot."
+            description="Properties will appear here once they register on Atrio."
           />
         ) : (
           rows.map((row, i) => (

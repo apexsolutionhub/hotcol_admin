@@ -93,7 +93,7 @@ export const EXCEL_IMPORT_DEFINITIONS: ExcelImportDefinition[] = [
       "Seed on-hand stock from the property’s existing register.",
     requiredModule: "Inventory",
     sheetName: "Item_registration",
-    fileBase: "hotcol-sample-item-registration",
+    fileBase: "atrio-sample-item-registration",
     columns: [
       { key: "name", label: "Item name", required: true },
       {
@@ -242,11 +242,11 @@ export const EXCEL_IMPORT_DEFINITIONS: ExcelImportDefinition[] = [
     kind: "purchase_request",
     title: "Purchase request",
     description:
-      "Seed purchase lines the property already tracked outside HostPilot.",
+      "Seed purchase lines the property already tracked outside Atrio.",
     requiredModule: "Inventory",
     lodgingOnly: true,
     sheetName: "Purchase_request",
-    fileBase: "hotcol-sample-purchase-request",
+    fileBase: "atrio-sample-purchase-request",
     columns: [
       { key: "itemName", label: "Item name", required: true },
       { key: "quantity", label: "Quantity", required: true },
@@ -329,13 +329,13 @@ export const EXCEL_IMPORT_DEFINITIONS: ExcelImportDefinition[] = [
       "Seed stock movements without changing on-hand qty. Matching names copy price/supplier from registration; unknown non-STORE names go to Fresh Bazaar.",
     requiredModule: "Inventory",
     sheetName: "Stockout_request",
-    fileBase: "hotcol-sample-stockout-request",
+    fileBase: "atrio-sample-stockout-request",
     columns: [
       {
         key: "itemRegistrationId",
         label: "Item registration ID",
         required: false,
-        hint: "Optional when the item already exists in HostPilot",
+        hint: "Optional when the item already exists in Atrio",
       },
       {
         key: "itemName",
@@ -397,7 +397,7 @@ export const EXCEL_IMPORT_DEFINITIONS: ExcelImportDefinition[] = [
     kind: "employee_registration",
     title: "Employee registration",
     description:
-      "Seed HR employees to match hotcol-user Add employee (required: name, department, wage type, salary, hire date).",
+      "Seed HR employees to match Atrio Add employee (required: name, department, wage type, salary, hire date).",
     requiredModule: "HR Module",
     sheetName: "Employees",
     fileBase: "employee_registration",

@@ -1,6 +1,6 @@
 # Prisma schema sync — hotcol-user project
 
-The shared HostPilot backend (`hotcol-user/BackEnd/prisma/schema.prisma`) includes models and fields for **editable module pricing** and **tenant fee overrides**.
+The shared Atrio backend (`hotcol-user/BackEnd/prisma/schema.prisma`) includes models and fields for **editable module pricing** and **tenant fee overrides**.
 
 Copy the same definitions into your **hotcol-user** `schema.prisma`, then run migrations on that database (shared MySQL).
 

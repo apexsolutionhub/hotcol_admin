@@ -25,7 +25,7 @@ export function getApexPageMeta(
     }
     return {
       title: "Tenants",
-      description: "Search and manage every HostPilot property",
+      description: "Search and manage every Atrio property",
     };
   }
   if (pathname.startsWith("/tenants/")) {
@@ -114,6 +114,6 @@ export function getApexPageMeta(
   }
   return {
     title: "Dashboard",
-    description: "HostPilot tenant management",
+    description: "Atrio tenant management",
   };
 }

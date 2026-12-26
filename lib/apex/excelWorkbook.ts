@@ -97,7 +97,7 @@ export async function downloadExcelImportSample(
   }
 
   const readMe = [
-    ["Instructions for filling this HostPilot import file"],
+    ["Instructions for filling this Atrio import file"],
     [],
     ...(tinNumber ? [["Property TIN", tinNumber]] : []),
     ["Template", def.title],
@@ -120,7 +120,7 @@ export async function downloadExcelImportSample(
     ["Step 5", "Dates must look like 2026-03-15. Yes/No fields use TRUE or FALSE."],
     [
       "Step 6",
-      "Image URL is optional — leave blank if you have no link. Pictures can be added later in HostPilot.",
+      "Image URL is optional — leave blank if you have no link. Pictures can be added later in Atrio.",
     ],
     ["Step 7", "Save the file and send it back to Apex to import."],
     [],

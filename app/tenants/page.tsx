@@ -289,9 +289,9 @@ function TenantsContent() {
         title={filterInactive ? "Inactive Tenants" : "Tenants"}
         description={
           filterInactive
-            ? "Suspended, banned, and deleted properties — no hotcol-user access while inactive"
+            ? "Suspended, banned, and deleted properties — no Atrio access while inactive"
             : statusFilter === "deleted"
-              ? "Soft-deleted properties kept for records — no hotcol-user access"
+              ? "Soft-deleted properties kept for records — no Atrio access"
               : "Search by business name, TIN, or Admin/Manager username"
         }
         breadcrumbs={
@@ -362,7 +362,7 @@ function TenantsContent() {
                   </Badge>
                 </div>
                 <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
-                  These properties cannot sign in to hotcol-user until restored from
+                  These properties cannot sign in to Atrio until restored from
                   Access control on the tenant detail page.
                 </p>
               </div>

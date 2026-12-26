@@ -327,7 +327,7 @@ export function ApexTenantExcelImport({ tenant }: Props) {
       if (isImportApiMissingError(msg)) {
         setImportApiMissing(true);
         toast.error(
-          "Import API is not deployed on hotcol-backend yet. Your file is validated and ready — redeploy the backend with apexImportTenantExcel to write rows.",
+          "Import API is not deployed on Atrio API yet. Your file is validated and ready — redeploy the backend with apexImportTenantExcel to write rows.",
         );
       } else if (msg) {
         toast.error(msg);
@@ -470,7 +470,7 @@ export function ApexTenantExcelImport({ tenant }: Props) {
             <p className="text-sm font-semibold text-foreground">Pictures</p>
             <p className="text-[13px] leading-relaxed text-muted-foreground">
               Image URL is optional. Leave blank for a placeholder, or paste a
-              public link. Photos can be attached later in hotcol-user.
+              public link. Photos can be attached later in Atrio.
             </p>
           </div>
         </div>
@@ -711,9 +711,9 @@ export function ApexTenantExcelImport({ tenant }: Props) {
                     </span>{" "}
                     mutation on{" "}
                     <span className="font-medium text-foreground">
-                      hotcol-backend
+                      Atrio API
                     </span>
-                    . Redeploy hotcol-backend, then click Import again.
+                    . Redeploy Atrio API, then click Import again.
                   </p>
                 </div>
               ) : null}

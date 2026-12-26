@@ -103,7 +103,7 @@ export function ApexPortfolioOwnerPanel({ tinNumber, hotelDisplayName }: Props) 
   return (
     <ApexTenantTabShell
       title="Portfolio owner"
-      description="Separate hotcol-owner app login for business owners — not the tenant Admin/Manager credential."
+      description="Separate Atrio Owner app login for business owners — not the tenant Admin/Manager credential."
       icon={UserCircle2}
       tone="slate"
     >

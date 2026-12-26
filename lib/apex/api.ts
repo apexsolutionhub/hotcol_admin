@@ -78,7 +78,7 @@ export async function apexGraphql<T>(
     const msg = String(response.data.errors[0]?.message || "GraphQL error");
     if (/pool timeout|failed to retrieve a connection/i.test(msg)) {
       throw new Error(
-        "Apex API could not open a database connection. Redeploy hotcol-backend and try again.",
+        "Apex API could not open a database connection. Redeploy Atrio API and try again.",
       );
     }
     throw new Error(msg);
@@ -96,7 +96,7 @@ export function mapApexApiError(error: unknown, fallback = "Request failed"): st
   })();
   if (graphqlMsg) {
     if (/pool timeout|failed to retrieve a connection/i.test(graphqlMsg)) {
-      return "Apex API could not open a database connection. Redeploy hotcol-backend and try again.";
+      return "Apex API could not open a database connection. Redeploy Atrio API and try again.";
     }
     return graphqlMsg;
   }
@@ -105,27 +105,27 @@ export function mapApexApiError(error: unknown, fallback = "Request failed"): st
       return `Request timed out (>${APEX_GRAPHQL_TIMEOUT_MS / 1000}s). The Vercel API may still be waking up — try again.`;
     }
     if (!error.response) {
-      return `Cannot reach the Apex API at ${API_URL}. The backend URL is wrong, blocked, or the Vercel function is crashing before it can answer. Open ${API_URL.replace(/\/graphql$/i, "/health")} and confirm DATABASE_URL is set on hotcol-backend.`;
+      return `Cannot reach the Apex API at ${API_URL}. The backend URL is wrong, blocked, or the Vercel function is crashing before it can answer. Open ${API_URL.replace(/\/graphql$/i, "/health")} and confirm DATABASE_URL is set on Atrio API.`;
     }
     if (error.response.status >= 500) {
       const bodyMsg = (() => {
         const data = error.response.data;
         if (typeof data === "string" && /FUNCTION_INVOCATION_FAILED/i.test(data)) {
-          return "Apex API is deployed but the Vercel function crashed on start. Set DATABASE_URL (and JWT_Secret) on hotcol-backend, then redeploy.";
+          return "Apex API is deployed but the Vercel function crashed on start. Set DATABASE_URL (and JWT_Secret) on Atrio API, then redeploy.";
         }
         if (error.response.status === 504) {
           return "Import batch timed out on the server (HTTP 504). Large stock-out files are sent in small batches — wait for progress and try again if a batch fails.";
         }
         const gql = data?.errors?.[0]?.message;
         if (typeof gql === "string" && gql.trim()) return gql.trim();
-        return `Apex API returned HTTP ${error.response.status}. Check Vercel logs for hotcol-backend.`;
+        return `Apex API returned HTTP ${error.response.status}. Check Vercel logs for Atrio API.`;
       })();
       return bodyMsg;
     }
   }
   if (error instanceof Error && error.message) {
     if (/pool timeout|failed to retrieve a connection/i.test(error.message)) {
-      return "Apex API could not open a database connection. Redeploy hotcol-backend and try again.";
+      return "Apex API could not open a database connection. Redeploy Atrio API and try again.";
     }
     return error.message;
   }

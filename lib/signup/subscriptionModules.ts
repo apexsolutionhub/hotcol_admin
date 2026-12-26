@@ -199,7 +199,7 @@ export function tenantPrimaryAccountTitle(businessType: BusinessType): string {
 export function tenantPrimaryAccountDescription(businessType: BusinessType): string {
   const role = tenantPrimaryRole(businessType);
   if (role === "Manager") {
-    return "Manager login for this hotel — grants access to the hotcol-user manager dashboard.";
+    return "Manager login for this hotel — grants access to the Atrio manager dashboard.";
   }
-  return "Admin login for this café — grants access to the hotcol-user admin dashboard.";
+  return "Admin login for this café — grants access to the Atrio admin dashboard.";
 }

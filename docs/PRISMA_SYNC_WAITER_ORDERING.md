@@ -1,6 +1,6 @@
 # Prisma sync — waiter ordering
 
-Shared DB fields for HostPilot Waiter. Apply DDL from **hotcol-user/BackEnd** (`prisma db push` or migrate). The shared GraphQL API lives in that same folder.
+Shared DB fields for Atrio Waiter. Apply DDL from **hotcol-user/BackEnd** (`prisma db push` or migrate). The shared GraphQL API lives in that same folder.
 
 ## `tenant_account`
 

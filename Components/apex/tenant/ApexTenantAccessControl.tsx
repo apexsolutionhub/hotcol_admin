@@ -39,7 +39,7 @@ export function ApexTenantAccessControl({
   const isDeleted = tenant.accountStatus === "deleted";
 
   const stateHint = isDeleted
-    ? "Removed from active portfolio — no hotcol-user logins. Restore to reactivate."
+    ? "Removed from active portfolio — no Atrio logins. Restore to reactivate."
     : isActive
       ? "Property can sign in normally."
       : isSuspended
